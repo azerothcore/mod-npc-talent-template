@@ -5,6 +5,7 @@
 #include "Creature.h"
 #include "ReputationMgr.h"
 #include "ScriptedGossip.h"
+#include "SpellInfo.h"
 #include "SpellMgr.h"
 
 #include <algorithm>
