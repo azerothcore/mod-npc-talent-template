@@ -4,6 +4,7 @@
 #include "Config.h"
 #include "Creature.h"
 #include "DatabaseEnv.h"
+#include "Language.h"
 #include "ReputationMgr.h"
 #include "ScriptedGossip.h"
 #include "SpellInfo.h"
