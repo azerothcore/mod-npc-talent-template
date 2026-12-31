@@ -3,6 +3,7 @@
 #include "Chat.h"
 #include "Config.h"
 #include "Creature.h"
+#include "DatabaseEnv.h"
 #include "ReputationMgr.h"
 #include "ScriptedGossip.h"
 #include "SpellInfo.h"
