@@ -35,7 +35,8 @@ INSERT INTO `module_string` (`module`, `id`, `string`) VALUES
 (@MODULE_STRING, 9, 'Template successfully created!'),
 (@MODULE_STRING, 10, 'Template skeleton successfully created! You can `.templatenpc reload` to test your template. WARNING: Templates need to be manually exported to `.sql`. See documentation for more info.'),
 (@MODULE_STRING, 11, 'Reloading templates for Template NPC table...'),
-(@MODULE_STRING, 12, 'Template NPC templates reloaded.');
+(@MODULE_STRING, 12, 'Template NPC templates reloaded.'),
+(@MODULE_STRING, 13, 'Your pet talents have been reset.');
 
 -- module string locales
 DELETE FROM `module_string_locale` WHERE `module` = @MODULE_STRING;
@@ -147,4 +148,13 @@ INSERT INTO `module_string_locale` (`module`, `id`, `locale`, `string`) VALUES
 (@MODULE_STRING, 12, 'zhTW', 'Template NPC 範本已重新載入。'),
 (@MODULE_STRING, 12, 'esES', 'Plantillas de Template NPC recargadas.'),
 (@MODULE_STRING, 12, 'esMX', 'Plantillas de Template NPC recargadas.'),
-(@MODULE_STRING, 12, 'ruRU', 'Шаблоны Template NPC перезагружены.');
+(@MODULE_STRING, 12, 'ruRU', 'Шаблоны Template NPC перезагружены.'),
+-- ID 13: RESET_PET_TALENTS
+(@MODULE_STRING, 13, 'koKR', '소환수의 특성이 초기화되었습니다.'),
+(@MODULE_STRING, 13, 'frFR', 'Les talents de votre familier ont été réinitialisés.'),
+(@MODULE_STRING, 13, 'deDE', 'Die Talente von deinem Tier wurden zurückgesetzt.'),
+(@MODULE_STRING, 13, 'zhCN', '你的宠物天赋已被重置。'),
+(@MODULE_STRING, 13, 'zhTW', '你的寵物天賦已被重置。'),
+(@MODULE_STRING, 13, 'esES', 'Los talentos de tu mascota se han restablecido.'),
+(@MODULE_STRING, 13, 'esMX', 'Los talentos de tu mascota se han restablecido.'),
+(@MODULE_STRING, 13, 'ruRU', 'Таланты вашего питомца сброшены.');

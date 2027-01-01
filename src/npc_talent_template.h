@@ -28,6 +28,8 @@ enum TemplateNpcStrings
     // Reload
     FEEDBACK_NPC_TALENT_TEMPLATE_RELOADING = 11,
     SUCCESS_NPC_TALENT_TEMPLATE_RELOADED = 12,
+    // Reset
+    SUCCESS_NPC_TALENT_TEMPLATE_RESET_PET_TALENTS = 13,
 };
 
 enum TemplateNpcSpells
