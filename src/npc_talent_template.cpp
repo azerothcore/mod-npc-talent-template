@@ -831,7 +831,7 @@ public:
     static void ResetPetTalents(Player* player)
     {
         player->ResetPetTalents();
-        player->GetSession()->SendAreaTriggerMessage(LANG_RESET_PET_TALENTS);
+        player->GetSession()->SendAreaTriggerMessage(player->GetSession()->GetModuleString(MODULE_STRING, SUCCESS_NPC_TALENT_TEMPLATE_RESET_PET_TALENTS)->c_str());
     }
 
     static void RemoveGlyphs(Player* player)
